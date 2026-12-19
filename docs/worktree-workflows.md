@@ -8,7 +8,7 @@ When building features with AI coding assistants, agents often write code, run d
 
 ```
                   +--------------------------------+
-                  |  Main Repo (B:/workgit/webapp) |
+                  |  Main Repo (~/projects/webapp) |
                   |  Branch: main | Port: 3000     |
                   +---------------+----------------+
                                   |

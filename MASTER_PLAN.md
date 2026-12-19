@@ -205,7 +205,7 @@ worktreeforge/
 ### Task 10: Visual Assets Generation & Portfolio Live Sync (Phase 2)
 - [x] Subtask 10.1: Generate authentic high-resolution UI preview (`docs/images/worktreeforge_preview.png`).
 - [x] Subtask 10.2: Generate animated demo GIF (`docs/images/worktreeforge_demo.gif`).
-- [x] Subtask 10.3: Execute MTLG Portfolio Sync Phase 2: migrate assets to `mtlg-site` and `mtlglabs-space`, update `projects.json` to LIVE, run sync scripts, commit/push, and broadcast to X.
+- [x] Subtask 10.3: Publish visual assets and live portfolio entry.
 
 ### Task 11: Usability & Advanced Improvements Suite
 - [x] Subtask 11.1: Dependency Fast-Link & Cache Sharing (`DependencyLinker` with Windows junctions and Unix symlinks for `node_modules`, `.venv`, `.cargo`, `target`).
